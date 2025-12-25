@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* 1. THE DESKTOP BACKGROUND */
+        body {
+            background-color: #ffdae9; /* Light Pink */
+            background-image: radial-gradient(#ffb7c5 2px, transparent 2px);
+            background-size: 30px 30px; /* Subtle pixel grid */
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* 2. THE WINDOW STRUCTURE */
+        .window {
+            width: 400px;
+            background: #ffffff;
+            border: 4px solid #000;
+            box-shadow: 8px 8px 0px #ff007f; /* Pink 8-bit shadow */
+        }
+
+        /* 3. THE PINK TITLE BAR */
+        .title-bar {
+            background: #ff007f;
+            color: white;
+            padding: 5px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            border-bottom: 4px solid #000;
+        }
+
+        .window-body {
+            padding: 20px;
+            color: #333;
+        }
+
+        /* 4. THE BUTTONS (YES/NO Style) */
+        .pixel-button {
+            background: #00f0f0; /* Cyan from your photos */
+            border: 3px solid #000;
+            padding: 5px 15px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 4px 4px 0px #000;
+            margin-right: 10px;
+        }
+
+        .pixel-button:active {
+            box-shadow: 0px 0px 0px #000;
+            transform: translate(4px, 4px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="window">
+        <div class="title-bar">
+            <span>MY_ARTICLE.EXE</span>
+            <span>X</span>
+        </div>
+        <div class="window-body">
+            <h2>Welcome to my world!</h2>
+            <p>This is where my 8-bit journey begins...</p>
+            
+            <button class="pixel-button">LIKE ♡</button>
+            <button class="pixel-button" style="background: #ffdae9;">COMMENT</button>
+        </div>
+    </div>
+
+</body>
+</html>
